@@ -7,6 +7,6 @@ Just a guy who use GitHub and do code. Currently interested in Software/Hardware
 > Feel free to let me know if we share the same interests!!
 
 ## 🌐 Get in Touch:
-|                                          LinkedIn                                                 |                Website                   |
+|                                          LinkedIn                                                 |                  Website                 |
 | ------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/achita-chitraphan) | [achita-c.com](https://www.achita-c.com) |
+| <p align="center"><a href="https://linkedin.com/in/achita-chitraphan"><img src="https://skillicons.dev/icons?i=linkedin" /></a></p> | <p align="center"><a href="https://www.achita-c.com"><img width="48" height="48" alt="img-icon" src="https://github.com/user-attachments/assets/ebc8419e-ae22-4efb-8f2c-1f67c626c598" /></a></p> |
